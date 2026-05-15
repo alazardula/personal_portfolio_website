@@ -1,0 +1,116 @@
+/* Overall body of the webpage */
+body{
+    background-color: aliceblue;
+    /* background-image: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), url("Design Photos/Personal Work/AB Logo.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; */
+}
+
+/* Header of the webpage */
+.contactHeader{
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    height: 72px;
+    /* background-color: dodgerblue; */
+}
+
+.contactHeader a{
+    width: 120px;
+    text-align: center;
+    text-decoration: none;
+    text-align: center;
+    color: #111;
+    padding: 8px 8px;
+}
+
+.logoLeft{
+    font-size: 24px;
+    font-weight: 700;
+    margin-right: auto;
+}
+
+.contactHeader .contactRight{
+    margin-left: auto;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Main section of the webpage */
+main{
+    min-height: calc(100vh - 72px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    margin-bottom: 45px;
+}
+
+.contactBox{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: rgba(105, 105, 105, 0.25);
+    border-radius: 15px;
+    padding: 45px;
+    margin: auto;
+    height: auto;
+    width: 800px;
+    /* box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15); */
+    backdrop-filter: blur(6px);
+}
+
+.formRow{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.contactBox button{
+    margin-top: 8px;
+    padding: 10px 16px;
+    background: dodgerblue;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.contactBox label{
+    display: block;
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #222;
+}
+
+.formRow textarea{
+    height: 350px;
+}
+
+/* responsiveness */
+@media (max-width: 520px){
+    .contactBox{
+        padding: 18px;
+    }
+}
+
+/* Footer of the webpage */
+.copyrightFtr{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 0 24px;
+    height: 72px;
+    /* background-color: dodgerblue; */
+}
+
+.copyrightFtr p{
+    text-align: center;
+    text-decoration: none;
+    color: #111;
+    padding: 8px 8px;
+    margin: auto;
+}

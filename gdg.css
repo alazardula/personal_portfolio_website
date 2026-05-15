@@ -1,0 +1,169 @@
+/* Overall body of the webpage */
+body{
+    background-color: aliceblue;
+}
+
+/* Header of the webpage */
+.gdgHeader{
+    display: flex;
+    align-items: center;
+    padding: 0 24px;
+    height: 72px;
+    /* background-color: dodgerblue; */
+}
+
+.gdgHeader a{
+    width: 120px;
+    text-align: center;
+    text-decoration: none;
+    text-align: center;
+    color: #111;
+    padding: 8px 8px;
+}
+
+.logoLeft{
+    font-size: 24px;
+    font-weight: 700;
+    margin-right: auto;
+}
+
+.gdgHeader .contactRight{
+    margin-left: auto;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Main section of the webpage */
+main{
+    min-height: calc(100vh - 72px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    margin: auto;
+    /* padding: 24px 16px; */
+    /* background-color: aqua; */
+}
+
+/* .gdgWork{
+    display: flex;
+    justify-content: space-between;
+    gap: 200px;
+    padding: 80px 80px 120px 80px;
+    background-color: brown; 
+} */
+
+.gdgWork{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 64px 24px 120px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 102px;
+    align-items: start;
+}
+
+/* .gdgWork img{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    margin: auto;
+    width: 425px;
+    height: 600px;
+} */
+
+.gdgWork img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    object-fit: fill;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    /* gap: 124px; */
+}
+
+/* Laptop/Desktop */
+@media(max-width: 1200px){
+    .gdgWork{
+        gap: 40px;
+        padding: 56px 20px 96px;
+    }
+}
+
+/* Tablet */
+@media(max-width: 900px){
+    .gdgWork{
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding: 48px 20px;
+    }
+
+    .gdgWork img{
+        object-fit: contain;
+    }
+}
+
+/* Smartphones / small screens */
+@media(max-width: 600px){
+    .gdgWork{
+        padding: 32px 16px;
+        gap: 20px;
+    }
+
+    .gdgWork img{
+        border-radius: 6px;
+        object-fit: contain;
+    }
+}
+
+.linkToPersonal{
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    margin: auto;
+    padding: 2%;
+    /* padding: 80px 80px 120px 80px; */
+    /* background-color: brown; */
+}
+
+.panel{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: black;
+    
+    padding: 30px;
+    background-color:dimgray;
+    color: antiquewhite;
+    border-radius: 15px;
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.panel:hover{
+    transform: scale(1.03);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.00);
+}
+
+/* Footer of the webpage */
+.copyrightFtr{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 0 24px;
+    height: 72px;
+    /* background-color: dodgerblue; */
+}
+
+.copyrightFtr p{
+    text-align: center;
+    text-decoration: none;
+    color: #111;
+    padding: 8px 8px;
+    margin: auto;
+}
